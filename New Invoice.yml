@@ -1,0 +1,99 @@
+info:
+  name: New Invoice
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/invoice
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: "{\r
+
+      \  \"UDFs\": [{ \"Value\": \"Elise\", \"FieldName\": \"ZOLOUSERID\" }],\r
+
+      \  \"items\": [\r
+
+      \    {\r
+
+      \      \"Qty\": 1,\r
+
+      \      \"UOM\": \"KG\",\r
+
+      \      \"TaxCode\": \"STAX\",\r
+
+      \      \"ItemCode\": \"BEA00001\",\r
+
+      \      \"UnitPrice\": 2.2936,\r
+
+      \      \"DeliveryDate\": \"63919584000000\",\r
+
+      \      \"TaxAdjustment\": 0,\r
+
+      \      \"FurtherDescription\": \"\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \      \"Qty\": 3,\r
+
+      \      \"UOM\": \"KG\",\r
+
+      \      \"TaxCode\": \"STAX\",\r
+
+      \      \"ItemCode\": \"BEA00001\",\r
+
+      \      \"UnitPrice\": 17.4312,\r
+
+      \      \"DeliveryDate\": \"63919584000000\",\r
+
+      \      \"TaxAdjustment\": 0.01,\r
+
+      \      \"FurtherDescription\": \"\"\r
+
+      \    },\r
+
+      \    {\r
+
+      \      \"UOM\": \"KG\",\r
+
+      \      \"FOCQty\": 1,\r
+
+      \      \"TaxCode\": \"STAX\",\r
+
+      \      \"ItemCode\": \"BEA00001\",\r
+
+      \      \"UnitPrice\": 5.4128,\r
+
+      \      \"DeliveryDate\": \"63919584000000\",\r
+
+      \      \"TaxAdjustment\": 0,\r
+
+      \      \"FurtherDescription\": \"\"\r
+
+      \    }\r
+
+      \  ],\r
+
+      \  \"DocDate\": \"2026-07-13\",\r
+
+      \  \"Remark1\": \"169868308842037\",\r
+
+      \  \"ShipInfo\": \"PO-250105576A\",\r
+
+      \  \"DebtorCode\": \"3000/001\",\r
+
+      \  \"CurrencyCode\": \"SGD\"\r
+
+      }"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

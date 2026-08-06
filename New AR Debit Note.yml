@@ -1,0 +1,73 @@
+info:
+  name: New AR Debit Note
+  type: http
+  seq: 19
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/ardebitnote
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": "<<New>>",
+        "DocDate": 63909820800000.0,
+        "DebtorCode": "3000/001",
+        "DisplayTerm": "30 DAYS",
+        "JournalType": "SALES",
+        "DNType": "Short",
+        "Ref": "REF-67890",
+        "SalesAgent": "",
+        "Description": "Debit Note for Undercharged Freight Fee",
+        "CurrencyCode": "MYR",
+        "CurrencyRate": 1.0,
+        "Total": 150.0,
+        "Tax": 0.0,
+        "NetTotal": 150.0,
+        "Cancelled": "F",
+        "Note": "Additional transport charge",
+        "Reason": "Undercharged in previous invoice",
+        "RefNo2": null,
+        "OurInvoiceNo": "INV-10002",
+        "InclusiveTax": "F",
+        "Details": [
+          {
+            "AccNo": "5000/001",
+            "ToAccountRate": 1.0,
+            "Description": "Additional freight charges",
+            "ProjNo": "",
+            "DeptNo": "",
+            "Amount": 150.0,
+            "TaxCode": null,
+            "Tax": 0.0,
+            "NetAmount": 150.0,
+            "TaxableAmt": 150.0,
+            "TaxAdjustment": 0.0,
+            "TaxRate": 0.0,
+            "TariffCode": null,
+            "UDFs": [
+              {
+                "FieldName": "DetailReason",
+                "Value": "Extra Distance Charge"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "AppKey",
+            "Value": "998877"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

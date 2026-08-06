@@ -1,0 +1,104 @@
+info:
+  name: New CashBook Payment
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/CashBookPayment
+  headers:
+    - name: app_key
+      value: 1fa360f55b5c47f883cff7196a6485f4
+  params:
+    - name: DocumentNumber
+      value: ""
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": "<<New>>",
+        "DocDate": 63920793600000.0,
+        "DocType": "PV",
+        "DealWith": "AMBANK",
+        "CurrencyCode": "MYR",
+        "CurrencyRate": 1.0,
+        "TotalPayment": 55.0,
+        "Total": 55.0,
+        "NetTotal": 55.0,
+        "Cancelled": "F",
+        "Note": "Monthly settlement",
+        "Description": "MERCHANT SETTLEMENT(DoIt Remit)",
+        "InclusiveTax": "F",
+        "Tax": 0.0,
+        "DocNo2": null,
+        "UDFs": [
+          {
+            "FieldName": "AppKey",
+            "Value": "09876"
+          }
+        ],
+        "Details": [
+          {
+            "AccNo": "6010/001",
+            "CurrencyRate": 1.0,
+            "ProjNo": "",
+            "DeptNo": "",
+            "TaxCode": null,
+            "Description": "MERCHANT SETTLEMENT(DoIt Remit)",
+            "FurtherDescription": "",
+            "Amount": 55.0,
+            "RCHQAmount": 0.0,
+            "SalesAgent": "",
+            "TaxableAmount": 0.0,
+            "Tax": 0.0,
+            "TaxPermitNo": "",
+            "TaxAdjustment": 0.0,
+            "TaxExportCountry": "",
+            "TaxRefNo": "",
+            "TaxRate": 0.0,
+            "TaxBRNo": "",
+            "TaxBName": "",
+            "TaxRegisterNo": "",
+            "TaxBillDate": 0.0,
+            "TaxCurrencyTax": 0.0,
+            "TaxCurrencyTaxableAmount": 0.0,
+            "InclusiveTax": "F",
+            "UDFs": [
+              {
+                "FieldName": "AppDtlKey",
+                "Value": "99887766"
+              }
+            ]
+          }
+        ],
+        "PaymentDetails": [
+          {
+            "PaymentMethod": "CASH IN HAND",
+            "PaymentBy": "",
+            "ToBankRate": 1.0,
+            "ChequeNo": "DUITNOW",
+            "FloatDay": 0,
+            "BankCharge": 0.0,
+            "PaymentAmount": 55.0,
+            "IsRCHQ": "F",
+            "RCHQDate": null,
+            "WithholdingTax": 0.0,
+            "BankChargeProjNo": null,
+            "BankChargeDeptNo": null,
+            "BankChargeTaxCode": null,
+            "BankChargeTaxRate": 0.0,
+            "BankChargeTax": 0.0,
+            "BankChargeTaxRefNo": ""
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

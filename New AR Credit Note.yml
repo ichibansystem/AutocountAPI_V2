@@ -1,0 +1,71 @@
+info:
+  name: New AR Credit Note
+  type: http
+  seq: 17
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/arcreditnote
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": "<<New>>",
+        "DocDate": 63909820800000.0,
+        "DebtorCode": "3000/001",
+        "JournalType": "SALES",
+        "CNType": "DISCOUNT",
+        "Ref": "REF-12345",
+        "Description": "Credit Note for Damaged Goods",
+        "CurrencyCode": "MYR",
+        "CurrencyRate": 1.0,
+        "Total": 100.0,
+        "Tax": 0.0,
+        "NetTotal": 100.0,
+        "Cancelled": "F",
+        "Note": "Customer returned partial order",
+        "Reason": "Damaged during transit",
+        "RefNo2": null,
+        "OurInvoiceNo": "INV-10001",
+        "InclusiveTax": "F",
+        "Details": [
+          {
+            "AccNo": "5000/001",
+            "ToAccountRate": 1.0,
+            "Description": "Refund for damaged stock",
+            "ProjNo": "",
+            "DeptNo": "",
+            "Amount": 100.0,
+            "TaxCode": null,
+            "Tax": 0.0,
+            "NetAmount": 100.0,
+            "TaxableAmt": 100.0,
+            "TaxAdjustment": 0.0,
+            "TaxRate": 0.0,
+            "TariffCode": null,
+            "UDFs": [
+              {
+                "FieldName": "DetailReason",
+                "Value": "Item Broken"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "AppKey",
+            "Value": "998877"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

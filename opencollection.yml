@@ -1,0 +1,47 @@
+opencollection: 1.0.0
+
+info:
+  name: Ichiban API for AutoCount V2
+  version: v2.2.26
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+docs:
+  content: |-
+    # Introduction
+
+    This API is for update AutoCount data.
+
+    This API will be run at client server, the URL will be customer domain or Fixed IP
+
+    # Overview
+
+    This API is subscription base
+
+    # Authentication
+
+    Developer need to get a valid appkey from Ichiban System
+
+    # Error Codes
+
+    OK, Error
+
+    # Rate limit
+
+    Currently no limit
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

@@ -1,0 +1,128 @@
+info:
+  name: New Sales Order
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/salesorder
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": "<<New>>",
+        "DocDate": 63909820800000.0,
+        "DebtorCode": "3000/001",
+        "DebtorName": "Acme Trading Sdn Bhd",
+        "Ref": "PO-998877",
+        "Description": "Sales Order for Office Supplies",
+        "DisplayTerm": "30 DAYS",
+        "SalesAgent": "",
+        "InvAddr1": "No. 12, Jalan Business 1",
+        "InvAddr2": "Taman Sanjung",
+        "InvAddr3": "50000 Kuala Lumpur",
+        "InvAddr4": "Malaysia",
+        "Phone1": "03-12345678",
+        "Fax1": "03-12345679",
+        "Attention": "Mr. John Tan",
+        "BranchCode": "HQ",
+        "DeliverAddr1": "Lot 45, Warehouse Park",
+        "DeliverAddr2": "Industrial Zone",
+        "DeliverAddr3": "40000 Shah Alam",
+        "DeliverAddr4": "Selangor",
+        "DeliverPhone1": "03-87654321",
+        "DeliverFax1": null,
+        "SalesExemptionNo": null,
+        "SalesExemptionExpiryDate": 0.0,
+        "Total": 100.0,
+        "Footer1Param": 0.0,
+        "Footer1Amt": 0.0,
+        "Footer1TaxCode": null,
+        "Footer2Param": 0.0,
+        "Footer2Amt": 0.0,
+        "Footer2TaxCode": null,
+        "Footer3Param": 0.0,
+        "Footer3Amt": 0.0,
+        "Footer3TaxCode": null,
+        "CurrencyCode": "MYR",
+        "CurrencyRate": 1.0,
+        "NetTotal": 100.0,
+        "AnalysisNetTotal": 100.0,
+        "Tax": 0.0,
+        "Transferable": "T",
+        "Note": "Handle with care",
+        "Remark1": null,
+        "Remark2": null,
+        "Remark3": null,
+        "Remark4": null,
+        "Cancelled": "F",
+        "ExternalLink": null,
+        "RefDocNo": null,
+        "ShipVia": "",
+        "ShipInfo": "Express Delivery",
+        "SalesLocation": "HQ",
+        "Footer1Tax": 0.0,
+        "Footer2Tax": 0.0,
+        "Footer3Tax": 0.0,
+        "RoundAdj": 0.0,
+        "FinalTotal": 100.0,
+        "CalcDiscountOnUnitPrice": "F",
+        "TaxableAmt": 100.0,
+        "InclusiveTax": "F",
+        "Footer1TaxRate": 0.0,
+        "Footer2TaxRate": 0.0,
+        "Footer3TaxRate": 0.0,
+        "TaxCurrencyTax": 0.0,
+        "TaxCurrencyTaxableAmt": 100.0,
+        "Items": [
+          {
+            "ItemCode": "BEA00001",
+            "Location": "HQ",
+            "Description": "Premium A4 Paper 80gsm",
+            "FurtherDescription": "500 sheets per ream",
+            "YourPONo": "PO-998877",
+            "YourPODate": 63909820800000.0,
+            "ProjNo": "",
+            "DeptNo": "",
+            "UOM": "KG",
+            "Qty": 5.0,
+            "FOCQty": 0.0,
+            "UnitPrice": 20.0,
+            "Discount": null,
+            "DiscountAmt": 0.0,
+            "TaxCode": null,
+            "Tax": 0.0,
+            "SubTotal": 100.0,
+            "CalcByPercent": 0.0,
+            "EstimateDeliveryDate": "2026-08-15",
+            "TaxableAmt": 100.0,
+            "TaxAdjustment": 0.0,
+            "ExtraDiscountAmt": 0.0,
+            "Desc2": null,
+            "DeliveryDate": 63910684800000.0,
+            "UDFs": [
+              {
+                "FieldName": "ItemColor",
+                "Value": "White"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "SourceChannel",
+            "Value": "Web Portal"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,54 @@
+info:
+  name: New Debtor
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/Debtor
+  headers:
+    - name: app_key
+      value: 1fa360f55b5c47f883cff7196a6485f4
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "AccNo": "3000/A001",
+        "ParentAccNo": "3000/000",
+        "CompanyName": "George Rao",
+        "Desc2": "",
+        "RegisterNo": "",
+        "IsActive": "T",
+        "Address1": "",
+        "Address2": "",
+        "Address3": "",
+        "Address4": "",
+        "PostCode": "",
+        "Phone1": "+65 98568729",
+        "Phone2": "",
+        "Fax1": "",
+        "Fax2": "",
+        "SalesAgent": "",
+        "DeliverAddr1": "#32-03, 7 Bishan Street 15",
+        "DeliverAddr2": "",
+        "DeliverAddr3": "",
+        "DeliverAddr4": "",
+        "DeliverPostCode": "573908",
+        "AreaCode": "",
+        "EmailAddress": "estron@163.com",
+        "WebURL": "",
+        "Attention": "",
+        "NatureOfBusiness": "",
+        "DisplayTerm": "C.O.D.",
+        "CurrencyCode": "SGD",
+        "TaxCode": "",
+        "UDFs": []
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

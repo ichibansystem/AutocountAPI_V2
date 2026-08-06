@@ -1,0 +1,68 @@
+info:
+  name: New AR Payment
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/arpayment
+  headers:
+    - name: app_key
+      value: 1fa360f55b5c47f883cff7196a6485f4
+  params:
+    - name: DocumentNumber
+      value: SO-000001
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": "<<New>>",
+        "DocNo2": null,
+        "DocDate": 63909820800000.0,
+        "DebtorCode": "3000/001",
+        "Description": "Payment received for INV-10001",
+        "ProjNo": "",
+        "DeptNo": "",
+        "CurrencyCode": "MYR",
+        "PaymentAmt": 500.0,
+        "Cancelled": "F",
+        "Details": [
+          {
+            "PaymentMethod": "CASH IN HAND",
+            "PaymentBy": "Acme Trading",
+            "ToBankRate": 1.0,
+            "ChequeNo": "TRX998877",
+            "FloatDay": 0,
+            "BankCharge": 0.0,
+            "BankChargeTaxCode": null,
+            "BankChargeTax": 0.0,
+            "BankChargeTaxRate": 0.0,
+            "BankChargeBillNo": null,
+            "PaymentAmt": 500.0,
+            "IsRCHQ": "F",
+            "RCHQDate": 0.0,
+            "UDFs": [
+              {
+                "FieldName": "BankRef",
+                "Value": "MBB123456"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "AppKey",
+            "Value": "998877"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

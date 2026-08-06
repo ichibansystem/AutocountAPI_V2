@@ -1,0 +1,77 @@
+info:
+  name: New AR Invoice
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/arinvoice
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  params:
+    - name: DocumentDate
+      value: "63858758400000"
+      type: query
+      disabled: true
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": null,
+        "DocDate": 63909820800000.0,
+        "DebtorCode": "3000/001",
+        "JournalType": "SALES",
+        "DueDate": 0.0,
+        "Description": "Test",
+        "DisplayTerm": null,
+        "SalesAgent": null,
+        "CurrencyCode": null,
+        "CurrencyRate": 0.0,
+        "Total": 0.0,
+        "Tax": 0.0,
+        "NetTotal": 0.0,
+        "PaymentAmount": 0.0,
+        "Outstanding": 0.0,
+        "Cancelled": null,
+        "Note": null,
+        "RefNo2": null,
+        "InclusiveTax": null,
+        "Details": [
+          {
+            "AccNo": "5000/001",
+            "ToAccountRate": 1.0,
+            "Description": "Test",
+            "Amount": 1000.0,
+            "NetAmount": 0.0,
+            "TaxableAmt": 0.0,
+            "TaxAdjustment": 0.0,
+            "TaxRate": 0.0,
+            "TariffCode": null,
+            "UDFs": [
+              {
+                "FieldName": "Field2",
+                "Value": "Test Detail UDF"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "Field1",
+            "Value": "Test Header UDF"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
