@@ -1,7 +1,7 @@
 info:
   name: Invoice Listing
   type: http
-  seq: 11
+  seq: 15
 
 http:
   method: GET

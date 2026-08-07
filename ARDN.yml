@@ -1,0 +1,22 @@
+info:
+  name: ARDN
+  type: http
+  seq: 27
+
+http:
+  method: GET
+  url: http://ichibanpayrollsystem.com:9000/autocount/api/ardebitnote?DocumentNo=DN2603-0001
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  params:
+    - name: DocumentNo
+      value: DN2603-0001
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
