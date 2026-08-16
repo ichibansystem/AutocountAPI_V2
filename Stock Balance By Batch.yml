@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://ichibanpayrollsystem.com:9000/autocount/api/stockbalancebybatch?Count=10&From=1&Items=Batch001&ZeroBalanceOption=0&BatchOption=1
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/stockbalancebybatch?Count=10&From=1&Items=Batch001&ZeroBalanceOption=0&BatchOption=1
   headers:
     - name: app_key
       value: "1fa360f55b5c47f883cff7196a6485f4 "

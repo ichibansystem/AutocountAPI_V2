@@ -5,7 +5,7 @@ info:
 
 http:
   method: POST
-  url: http://ichibanpayrollsystem.com:9000/autocount/api/ardebitnote
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/ardebitnote
   headers:
     - name: app_key
       value: "1fa360f55b5c47f883cff7196a6485f4 "
