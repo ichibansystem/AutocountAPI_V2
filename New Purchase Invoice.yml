@@ -1,0 +1,141 @@
+info:
+  name: New Purchase Invoice
+  type: http
+  seq: 33
+
+http:
+  method: POST
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/purchaseinvoice
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": null,
+        "DocDate": 63924940800000,
+        "CreditorCode": "4000/A01",
+        "CreditorName": null,
+        "Ref": null,
+        "Description": null,
+        "DisplayTerm": null,
+        "PurchaseAgent": null,
+        "InvAddr1": null,
+        "InvAddr2": null,
+        "InvAddr3": null,
+        "InvAddr4": null,
+        "Phone1": null,
+        "Fax1": null,
+        "Attention": null,
+        "BranchCode": null,
+        "DeliverAddr1": null,
+        "DeliverAddr2": null,
+        "DeliverAddr3": null,
+        "DeliverAddr4": null,
+        "DeliverPhone1": null,
+        "DeliverFax1": null,
+        "Total": 0.0,
+        "Footer1Param": 0.0,
+        "Footer1Amt": 0.0,
+        "Footer1TaxCode": null,
+        "Footer2Param": 0.0,
+        "Footer2Amt": 0.0,
+        "Footer2TaxCode": null,
+        "Footer3Param": 0.0,
+        "Footer3Amt": 0.0,
+        "Footer3TaxCode": null,
+        "CurrencyCode": null,
+        "CurrencyRate": 0.0,
+        "NetTotal": 0.0,
+        "Tax": 0.0,
+        "Transferable": null,
+        "Note": null,
+        "Remark1": "AAA",
+        "Remark2": "BBB",
+        "Remark3": null,
+        "Remark4": null,
+        "Cancelled": null,
+        "ExternalLink": null,
+        "RefDocNo": null,
+        "ShipVia": null,
+        "ShipInfo": null,
+        "PurchaseLocation": null,
+        "Footer1Tax": 0.0,
+        "Footer2Tax": 0.0,
+        "Footer3Tax": 0.0,
+        "RoundAdj": 0.0,
+        "FinalTotal": 0.0,
+        "CalcDiscountOnUnitPrice": null,
+        "TaxableAmt": 0.0,
+        "InclusiveTax": null,
+        "Footer1TaxRate": 0.0,
+        "Footer2TaxRate": 0.0,
+        "Footer3TaxRate": 0.0,
+        "TaxCurrencyTax": 0.0,
+        "TaxCurrencyTaxableAmt": 0.0,
+        "Items": [
+          {
+            "AccNo":"5140/000",
+            "ItemCode": "A001",
+            "Location": null,
+            "Description": null,
+            "FurtherDescription": null,
+            "ProjNo": null,
+            "DeptNo": null,
+            "UOM": "PCS",
+            "Qty": 5.0,
+            "FOCQty": 0.0,
+            "UnitPrice": 20.5,
+            "Discount": null,
+            "DiscountAmt": 0.0,
+            "TaxCode": null,
+            "Tax": 0.0,
+            "SubTotal": 0.0,
+            "CalcByPercent": 0.0,
+            "EstimateDeliveryDate": null,
+            "TaxableAmt": 0.0,
+            "TaxAdjustment": 0.0,
+            "ExtraDiscountAmt": 0.0,
+            "Desc2": null,
+            "DeliveryDate": 0.0,
+            "UDFs": null
+          },
+          {
+            "AccNo":"5140/000",      
+            "ItemCode": "11111",
+            "Location": null,
+            "Description": null,
+            "FurtherDescription": null,
+            "ProjNo": null,
+            "DeptNo": null,
+            "UOM": "PCS",
+            "Qty": 5.0,
+            "FOCQty": 0.0,
+            "UnitPrice": 20.5,
+            "Discount": null,
+            "DiscountAmt": 0.0,
+            "TaxCode": null,
+            "Tax": 0.0,
+            "SubTotal": 0.0,
+            "CalcByPercent": 0.0,
+            "EstimateDeliveryDate": null,
+            "TaxableAmt": 0.0,
+            "TaxAdjustment": 0.0,
+            "ExtraDiscountAmt": 0.0,
+            "Desc2": null,
+            "DeliveryDate": 63935308800000.0,
+            "UDFs": null
+          }
+        ],
+        "UDFs": null
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
