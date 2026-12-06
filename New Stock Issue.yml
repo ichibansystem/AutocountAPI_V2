@@ -1,0 +1,85 @@
+info:
+  name: New Stock Issue
+  type: http
+  seq: 39
+
+http:
+  method: POST
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/stockissue
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "DocNo": null,
+        "DocDate": 63921312000000,
+        "Description": "For 3000/001",
+        "Note": null,
+        "Remark1": null,
+        "Remark2": null,
+        "Remark3": null,
+        "Remark4": null,
+        "Cancelled": null,
+        "RefDocNo": null,  
+        "Items": [
+          {
+            "ItemCode": "BEA00002",
+            "Location": null,
+            "BatchNo": null,
+            "Description": null,
+            "FurtherDescription": null,
+            "ProjNo": null,
+            "DeptNo": null,
+            "UOM": "PKT",
+            "Qty": 5.0,
+            "UnitCost": 20.5,
+            "Desc2": null,
+            "UDFs": [
+              {
+                "FieldName": "AppDtlKey",
+                "Value": "99887766"
+              }
+            ]
+          },
+          {
+            "ItemCode": "BEA00001",
+            "Location": null,
+            "BatchNo": null,
+            "Description": null,
+            "FurtherDescription": null,
+            "ProjNo": null,
+            "DeptNo": null,
+            "UOM": "KG",
+            "Qty": 5.0,
+            "UnitCost": 20.5,      
+            "Desc2": null,
+            "UDFs": [
+              {
+                "FieldName": "AppDtlKey",
+                "Value": "99887766"
+              }
+            ]
+          }
+        ],
+        "UDFs": [
+          {
+            "FieldName": "DeviceID",
+            "Value": "12345"
+          },
+          {
+            "FieldName": "AppKey",
+            "Value": "09876"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

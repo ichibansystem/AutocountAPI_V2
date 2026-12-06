@@ -1,0 +1,34 @@
+info:
+  name: Stock Balance Listing
+  type: http
+  seq: 37
+
+http:
+  method: GET
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/stockbalance?Location=KK&ItemCode=A001
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  params:
+    - name: Count
+      value: "10"
+      type: query
+      disabled: true
+    - name: From
+      value: "1"
+      type: query
+      disabled: true
+    - name: Location
+      value: KK
+      type: query
+    - name: ItemCode
+      value: A001
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

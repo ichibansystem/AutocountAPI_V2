@@ -1,0 +1,26 @@
+info:
+  name: Stock Issue Listing
+  type: http
+  seq: 39
+
+http:
+  method: GET
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/stockissue?DocumentDate=63921312000000&Page=1
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  params:
+    - name: DocumentDate
+      value: "63921312000000"
+      type: query
+    - name: Page
+      value: "1"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
