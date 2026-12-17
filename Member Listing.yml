@@ -1,0 +1,26 @@
+info:
+  name: Member Listing
+  type: http
+  seq: 42
+
+http:
+  method: GET
+  url: "{{DemoServerURL}}autocount/api/member?Count=30&From=1"
+  headers:
+    - name: app_key
+      value: "1fa360f55b5c47f883cff7196a6485f4 "
+  params:
+    - name: Count
+      value: "30"
+      type: query
+    - name: From
+      value: "1"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

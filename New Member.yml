@@ -1,0 +1,55 @@
+info:
+  name: New Member
+  type: http
+  seq: 43
+
+http:
+  method: POST
+  url: http://apidemo.ichibansystem.com:9000/autocount/api/Creditor
+  headers:
+    - name: app_key
+      value: 1fa360f55b5c47f883cff7196a6485f4
+  body:
+    type: json
+    data: |-
+      {
+        "EditMode": 0,
+        "AccNo": "4000/A001",
+        "ParentAccNo": "4000/000",
+        "CompanyName": "AAA Rao",
+        "Desc2": "",
+        "RegisterNo": "",
+        "IsActive": "T",
+        "Address1": "",
+        "Address2": "",
+        "Address3": "",
+        "Address4": "",
+        "PostCode": "",
+        "Phone1": "+65 98765432",
+        "Phone2": "",
+        "Fax1": "",
+        "Fax2": "",
+        "SalesAgent": "",
+        "DeliverAddr1": "#32-03, 7 Bishan Street 99",
+        "DeliverAddr2": "",
+        "DeliverAddr3": "",
+        "DeliverAddr4": "",
+        "DeliverPostCode": "012345",
+        "AreaCode": "",
+        "EmailAddress": "Rao@xx.com",
+        "WebURL": "",
+        "Attention": "",
+        "NatureOfBusiness": "",
+        "DisplayTerm": "C.O.D.",
+        "CurrencyCode": "SGD",
+        "TaxCode": "",
+        "UDFs": []
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
